@@ -1,0 +1,13 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "include": ["."],
+  "exclude": [".venv"],
+  "reportMissingImports": "none",
+  "analysis": {
+    "useLibraryCodeForTypes": true,
+    "autoSearchPaths": true,
+    "extraPaths": ["."]
+  }
+}
